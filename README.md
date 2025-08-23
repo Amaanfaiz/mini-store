@@ -1,4 +1,21 @@
-# Mini E-Commerce UI — Step 2 (Auth + Cart with Bloc)
+# Mini E-Commerce App (Flutter + Bloc)
+- A small Flutter/Dart project I built to demonstrate cross-platform mobile development.
+- The app shows a complete flow from login to product browsing and cart management,
+- and highlights how Flutter + Bloc architecture can deliver clean, scalable apps quickly
+
+# What the App Does
+- Login Flow → simple email/password form with validation and loading state.
+- Product Grid → shows a list of items in a clean, responsive UI.
+- Shopping Cart → add, remove, and clear items with auto-updating totals.
+- Cross-Platform Ready → runs on Android, iOS (via simulator), and even web with one codebase.
+
+# How I Built It
+- Framework: Flutter 3.35 + Dart 3.x
+- State Management: Bloc → keeps app logic predictable and easy to test.
+- Architecture: Clean separation of UI, business logic, and data (see diagram below).
+- Storage: SharedPreferences to simulate session persistence.
+
+
 
 Flutter 3.35 + Bloc demo app:
 - **AuthBloc**: login with loading/error + token persistence (SharedPreferences)
@@ -6,10 +23,9 @@ Flutter 3.35 + Bloc demo app:
 - **Screens**: Login → Product List → Cart
 
 ## Run
-```bash
 flutter pub get
 flutter run
-```
+
 
 ## Notes
 - Auth is mocked via `AuthRepository.login()`; replace with Node.js API later.
