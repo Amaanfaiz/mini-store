@@ -26,7 +26,7 @@ Flutter 3.35 + Bloc demo app:
 ```bash
 flutter pub get
 flutter run
-
+```
 
 ## Notes
 - Auth is mocked via `AuthRepository.login()`; replace with Node.js API later.
