@@ -23,6 +23,7 @@ Flutter 3.35 + Bloc demo app:
 - **Screens**: Login → Product List → Cart
 
 ## Run
+```bash
 flutter pub get
 flutter run
 
