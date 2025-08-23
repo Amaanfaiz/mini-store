@@ -39,3 +39,10 @@ flutter run
 - `lib/repositories/*` — Auth + Product data
 - `lib/screens/*` — Login, ProductList, Cart
 - `lib/widgets/*` — UI components
+
+## Screen shorts
+![Login](screenshots/login.png)
+![Products](screenshots/products.png)
+![Cart](screenshots/cart.png)
+
+
